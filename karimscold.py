@@ -16,7 +16,8 @@ from telegram.ext import (
 from telegram.error import BadRequest
 
 # ========== الاعدادات ==========
-TOKEN = "8617677452:AAEV6N49F1-M6IWC6wfWJMMX_m3PKQB0Q7Q"
+import os
+TOKEN = os.environ.get("BOT_TOKEN")
 ADMIN_ID = 7779584407
 
 # قنوات الاشتراك الاجباري
